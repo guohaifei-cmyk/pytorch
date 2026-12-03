@@ -1,0 +1,27 @@
+test/distributed/tensor/test_random_ops.py
+  s_7c4b7cd08601e1::t_922ff58090e4f1 5,354,379-418,421-437,1139
+  s_7c4b7cd08601e1::t_fe1e255985f696 9,419-420
+torch/distributed/tensor/_api.py
+  s_7c4b7cd08601e1::t_a1eefd1818dc46 1494-1496,1498,1500
+torch/distributed/tensor/_random.py
+  s_7c4b7cd08601e1::t_fe7bccc495a95a 5,7
+  s_7c4b7cd08601e1::t_a1eefd1818dc46 40-41,46-48,59-61,63,65-72,78,80-81,91,97,107
+torch/distributed/tensor/_dispatch.py
+  s_7c4b7cd08601e1::t_a1eefd1818dc46 376-377,389,407,409,421,432,435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.1",
+  "base_commit_sha": "66e8e634f4466dc1b13a0ce866e3add1e2b98437",
+  "prompts": {},
+  "sessions": {
+    "s_7c4b7cd08601e1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dc6253b66ffeZBuIMGRt2p3W4g",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "gcw_XEWTGrEU <guohaifei@huawei.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+torch/_inductor/fx_passes/overlap_scheduling.py
+  s_7c4b7cd08601e1::t_dfef70ebd23224 1023-1026,1038-1040
+  s_7c4b7cd08601e1::t_2d32139e899bb7 1021
+  s_7c4b7cd08601e1::t_1d5f9c706b0017 485-486,488-489,496-498,507-508,728,1022,1027-1036,1996,2014-2016,2021,2028,2033
+test/distributed/test_overlap_bucketing_unit.py
+  s_7c4b7cd08601e1::t_dfef70ebd23224 59-60
+  s_7c4b7cd08601e1::t_3b5baa80b79d16 55,1734-1737,1741,1745,1747-1748,1776-1779,1781
+torch/_inductor/comm_analysis.py
+  s_7c4b7cd08601e1::t_1d5f9c706b0017 567,1034-1035,1043,1091,1106
+test/inductor/test_comm_analysis.py
+  s_7c4b7cd08601e1::t_3b5baa80b79d16 228-235
+  s_7c4b7cd08601e1::t_1c71b16f24657c 159-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.1",
+  "base_commit_sha": "48f9dd6efb993a2f93cce0e946b20791973d25e5",
+  "prompts": {},
+  "sessions": {
+    "s_7c4b7cd08601e1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dc6253b66ffeZBuIMGRt2p3W4g",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "gcw_XEWTGrEU <guohaifei@huawei.com>"
+    }
+  }
+}

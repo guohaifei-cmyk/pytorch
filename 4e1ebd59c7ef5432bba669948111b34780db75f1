@@ -1,0 +1,37 @@
+torch/_inductor/comm_analysis.py
+  s_7c4b7cd08601e1::t_589570b39f7980 134-139,170-176,178,211-217,222,508-511,515,518,525-528,532,560,608,614-615,619,780-781,803,819,846,848-851,912,926-931,963,965-969,1034-1044,1090,1159-1163
+  s_7c4b7cd08601e1::t_37222c789d5ce9 220,605,845,847
+torch/_inductor/fx_passes/overlap_scheduling.py
+  s_7c4b7cd08601e1::t_240ec11c1a44c5 1025-1027,1828
+  s_7c4b7cd08601e1::t_fc5e0b38eb5008 18,478-493,1024,1028-1029,1815,1821,1831,1839-1840,1885,1980,1982,1986,2005,2007,2014
+  s_7c4b7cd08601e1::t_3ba5511c81eb54 1979
+  s_7c4b7cd08601e1::t_1b530e97e898be 2019
+  s_7c4b7cd08601e1::t_dba4fee3ed460e 1981,1983-1985
+test/distributed/test_overlap_bucketing_unit.py
+  s_7c4b7cd08601e1::t_7f8ceae6099274 53-60,1499,1550,1597,1671,1712,1731-1753,1755-1777,1779-1780,1950,2025
+  s_7c4b7cd08601e1::t_a6a2a446d7664d 1754
+  s_7c4b7cd08601e1::t_b91422958f16da 1778
+test/inductor/test_comm_analysis.py
+  s_7c4b7cd08601e1::t_2c548b19a45510 49,51,53-55,65,68,71,158,164-165,168-173,177-178,223-242,245-262,299-300
+  s_7c4b7cd08601e1::t_b91422958f16da 243-244
+  s_7c4b7cd08601e1::t_37222c789d5ce9 174-176
+test/inductor/test_snode_runtime.py
+  s_7c4b7cd08601e1::t_37222c789d5ce9 329
+  s_7c4b7cd08601e1::t_7f8ceae6099274 9-12,324-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.1",
+  "base_commit_sha": "4e1ebd59c7ef5432bba669948111b34780db75f1",
+  "prompts": {},
+  "sessions": {
+    "s_7c4b7cd08601e1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dc6253b66ffeZBuIMGRt2p3W4g",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "gcw_XEWTGrEU <guohaifei@huawei.com>"
+    }
+  }
+}
